@@ -1,0 +1,129 @@
+\doxysection{Класс route\+Cipher}
+\hypertarget{classrouteCipher}{}\label{classrouteCipher}\index{routeCipher@{routeCipher}}
+
+
+Класс шифрования методом маршрутной перестановки.  
+
+
+
+
+{\ttfamily \#include $<$route\+Cipher.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classrouteCipher_a2f562591a04f0e797803f198eb5970bc}{route\+Cipher}} (int k)
+\begin{DoxyCompactList}\small\item\em Создаёт объект шифра маршрутной перестановки. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classrouteCipher_a25d433d47f78f58676fe480fbfff77a9}{encrypt}} (const std\+::string \&text)
+\begin{DoxyCompactList}\small\item\em Шифрует открытый текст методом маршрутной перестановки. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classrouteCipher_aae8d80dccc5447446072fe0a0bdbad8d}{decrypt}} (const std\+::string \&text)
+\begin{DoxyCompactList}\small\item\em Расшифровывает текст методом маршрутной перестановки. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classrouteCipher_a467c1ce2cb56e2a16784f2f168141b22}{get\+Valid\+Key}} (int k)
+\item 
+std\+::string \mbox{\hyperlink{classrouteCipher_a060ed8c8e875e1827dcb2bacc78b6969}{get\+Valid\+Open\+Text}} (const std\+::string \&text)
+\item 
+std\+::string \mbox{\hyperlink{classrouteCipher_a7319d5894a78a462f03cf6a7ecf84257}{get\+Valid\+Cipher\+Text}} (const std\+::string \&text)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classrouteCipher_acd4c083fe69edf7f1a5695698503da24}{key}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс шифрования методом маршрутной перестановки. 
+
+Выполняет шифрование и расшифрование сообщений с помощью табличной маршрутной перестановки. 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classrouteCipher_a2f562591a04f0e797803f198eb5970bc}\label{classrouteCipher_a2f562591a04f0e797803f198eb5970bc} 
+\index{routeCipher@{routeCipher}!routeCipher@{routeCipher}}
+\index{routeCipher@{routeCipher}!routeCipher@{routeCipher}}
+\doxysubsubsection{\texorpdfstring{routeCipher()}{routeCipher()}}
+{\footnotesize\ttfamily route\+Cipher\+::route\+Cipher (\begin{DoxyParamCaption}\item[{int}]{k }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Создаёт объект шифра маршрутной перестановки. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em k} & Числовой ключ шифрования. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\Hypertarget{classrouteCipher_aae8d80dccc5447446072fe0a0bdbad8d}\label{classrouteCipher_aae8d80dccc5447446072fe0a0bdbad8d} 
+\index{routeCipher@{routeCipher}!decrypt@{decrypt}}
+\index{decrypt@{decrypt}!routeCipher@{routeCipher}}
+\doxysubsubsection{\texorpdfstring{decrypt()}{decrypt()}}
+{\footnotesize\ttfamily std\+::string route\+Cipher\+::decrypt (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{text }\end{DoxyParamCaption})}
+
+
+
+Расшифровывает текст методом маршрутной перестановки. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em text} & Зашифрованное сообщение. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Расшифрованное сообщение. 
+\end{DoxyReturn}
+\Hypertarget{classrouteCipher_a25d433d47f78f58676fe480fbfff77a9}\label{classrouteCipher_a25d433d47f78f58676fe480fbfff77a9} 
+\index{routeCipher@{routeCipher}!encrypt@{encrypt}}
+\index{encrypt@{encrypt}!routeCipher@{routeCipher}}
+\doxysubsubsection{\texorpdfstring{encrypt()}{encrypt()}}
+{\footnotesize\ttfamily std\+::string route\+Cipher\+::encrypt (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{text }\end{DoxyParamCaption})}
+
+
+
+Шифрует открытый текст методом маршрутной перестановки. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em text} & Исходное сообщение. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Зашифрованное сообщение. 
+\end{DoxyReturn}
+\Hypertarget{classrouteCipher_a7319d5894a78a462f03cf6a7ecf84257}\label{classrouteCipher_a7319d5894a78a462f03cf6a7ecf84257} 
+\index{routeCipher@{routeCipher}!getValidCipherText@{getValidCipherText}}
+\index{getValidCipherText@{getValidCipherText}!routeCipher@{routeCipher}}
+\doxysubsubsection{\texorpdfstring{getValidCipherText()}{getValidCipherText()}}
+{\footnotesize\ttfamily std\+::string route\+Cipher\+::get\+Valid\+Cipher\+Text (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{text }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classrouteCipher_a467c1ce2cb56e2a16784f2f168141b22}\label{classrouteCipher_a467c1ce2cb56e2a16784f2f168141b22} 
+\index{routeCipher@{routeCipher}!getValidKey@{getValidKey}}
+\index{getValidKey@{getValidKey}!routeCipher@{routeCipher}}
+\doxysubsubsection{\texorpdfstring{getValidKey()}{getValidKey()}}
+{\footnotesize\ttfamily int route\+Cipher\+::get\+Valid\+Key (\begin{DoxyParamCaption}\item[{int}]{k }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classrouteCipher_a060ed8c8e875e1827dcb2bacc78b6969}\label{classrouteCipher_a060ed8c8e875e1827dcb2bacc78b6969} 
+\index{routeCipher@{routeCipher}!getValidOpenText@{getValidOpenText}}
+\index{getValidOpenText@{getValidOpenText}!routeCipher@{routeCipher}}
+\doxysubsubsection{\texorpdfstring{getValidOpenText()}{getValidOpenText()}}
+{\footnotesize\ttfamily std\+::string route\+Cipher\+::get\+Valid\+Open\+Text (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{text }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+\doxysubsection{Данные класса}
+\Hypertarget{classrouteCipher_acd4c083fe69edf7f1a5695698503da24}\label{classrouteCipher_acd4c083fe69edf7f1a5695698503da24} 
+\index{routeCipher@{routeCipher}!key@{key}}
+\index{key@{key}!routeCipher@{routeCipher}}
+\doxysubsubsection{\texorpdfstring{key}{key}}
+{\footnotesize\ttfamily int route\+Cipher\+::key\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{routeCipher_8h}{route\+Cipher.\+h}}\item 
+\mbox{\hyperlink{routeCipher_8cpp}{route\+Cipher.\+cpp}}\end{DoxyCompactItemize}

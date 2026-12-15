@@ -33,10 +33,11 @@
   \usepackage{ifxetex}
   % NLS support packages
   \usepackage[T2A]{fontenc}
+  % Font selection
+  \usepackage[T1]{fontenc}
 \usepackage[russian]{babel}
   % Define default fonts
   % Font selection
-  \usepackage[T1]{fontenc}
   % set main and monospaced font
   \usepackage[scaled=.90]{helvet}
 \usepackage{courier}
@@ -92,6 +93,7 @@
   \makeatletter
   \newcommand\hrulefilll{\leavevmode\leaders\hrule\hskip 0pt plus 1filll\kern\z@}
   \makeatother
+  % Headers & footers
   % Headers & footers
   \usepackage{fancyhdr}
   \pagestyle{fancyplain}
@@ -163,7 +165,9 @@
     }
   % Custom commands used by the header
   % Custom commands
-  \newcommand{\clearemptydoublepage}{\newpage}
+  \newcommand{\clearemptydoublepage}{%
+    \newpage{\pagestyle{empty}\cleardoublepage}%
+  }
   % caption style definition
   \usepackage{caption}
   \captionsetup{labelsep=space,justification=centering,font={bf},singlelinecheck=off,skip=4pt,position=top}
@@ -220,8 +224,8 @@
 \input{classmodAlphaCipher}
 \input{classrouteCipher}
 \chapter{Файлы}
-\input{Gronsfeld_2main_8cpp}
-\input{RouteCipher_2main_8cpp}
+\input{2Labwork2_2main_8cpp}
+\input{2labwork2__route_2main_8cpp}
 \input{modAlphaCipher_8cpp}
 \input{modAlphaCipher_8h}
 \input{modAlphaCipher_8h_source}

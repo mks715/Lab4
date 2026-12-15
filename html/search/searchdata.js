@@ -1,8 +1,8 @@
 var indexSectionsWithContent =
 {
-  0: "2acdegkmnrt",
+  0: "acdegkmnrt",
   1: "cmr",
-  2: "2mrt",
+  2: "gmrt",
   3: "cdegmrt",
   4: "akn"
 };
